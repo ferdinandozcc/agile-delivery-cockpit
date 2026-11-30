@@ -1,0 +1,3 @@
+# Standard library only for the default build.
+# Optional, for the AI-drafted weekly update (ADC_MODE=llm):
+# anthropic

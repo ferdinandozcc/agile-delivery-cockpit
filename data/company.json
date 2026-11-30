@@ -1,0 +1,822 @@
+{
+  "brand": "Ovantra",
+  "as_of": "2026-11-27",
+  "current_sprint": 49,
+  "current_day": 5,
+  "sprint_days": 10,
+  "squads": [
+    {
+      "code": "BW",
+      "name": "Booking Web",
+      "product": "Web booking",
+      "method": "Scrum",
+      "size": 6
+    },
+    {
+      "code": "MA",
+      "name": "Mobile App",
+      "product": "iOS and Android app",
+      "method": "Scrum",
+      "size": 7
+    },
+    {
+      "code": "CP",
+      "name": "Claims Portal",
+      "product": "Claims self-service",
+      "method": "Scrum",
+      "size": 5
+    },
+    {
+      "code": "PA",
+      "name": "Partner API",
+      "product": "Partner integrations",
+      "method": "Scrum",
+      "size": 5
+    },
+    {
+      "code": "BO",
+      "name": "Back Office",
+      "product": "Internal operations tools",
+      "method": "Scrum",
+      "size": 4
+    }
+  ],
+  "sprints": [
+    {
+      "squad": "BW",
+      "number": 43,
+      "committed": 35,
+      "completed": 31,
+      "unplanned": 2,
+      "carried_over": 4,
+      "goal": "Cancellation flow behind a flag",
+      "goal_met": true
+    },
+    {
+      "squad": "BW",
+      "number": 44,
+      "committed": 36,
+      "completed": 35,
+      "unplanned": 4,
+      "carried_over": 1,
+      "goal": "Faster search results page",
+      "goal_met": true
+    },
+    {
+      "squad": "BW",
+      "number": 45,
+      "committed": 35,
+      "completed": 30,
+      "unplanned": 3,
+      "carried_over": 5,
+      "goal": "Price breakdown at checkout",
+      "goal_met": true
+    },
+    {
+      "squad": "BW",
+      "number": 46,
+      "committed": 32,
+      "completed": 30,
+      "unplanned": 4,
+      "carried_over": 2,
+      "goal": "Accessible date picker",
+      "goal_met": true
+    },
+    {
+      "squad": "BW",
+      "number": 47,
+      "committed": 31,
+      "completed": 28,
+      "unplanned": 3,
+      "carried_over": 3,
+      "goal": "Saved travellers",
+      "goal_met": true
+    },
+    {
+      "squad": "BW",
+      "number": 48,
+      "committed": 34,
+      "completed": 31,
+      "unplanned": 3,
+      "carried_over": 3,
+      "goal": "Core Web Vitals on mobile",
+      "goal_met": true
+    },
+    {
+      "squad": "MA",
+      "number": 43,
+      "committed": 38,
+      "completed": 29,
+      "unplanned": 3,
+      "carried_over": 9,
+      "goal": "Trip wallet first screens",
+      "goal_met": false
+    },
+    {
+      "squad": "MA",
+      "number": 44,
+      "committed": 39,
+      "completed": 31,
+      "unplanned": 4,
+      "carried_over": 8,
+      "goal": "Offline policy documents",
+      "goal_met": false
+    },
+    {
+      "squad": "MA",
+      "number": 45,
+      "committed": 39,
+      "completed": 30,
+      "unplanned": 2,
+      "carried_over": 9,
+      "goal": "Push for flight changes",
+      "goal_met": false
+    },
+    {
+      "squad": "MA",
+      "number": 46,
+      "committed": 42,
+      "completed": 31,
+      "unplanned": 2,
+      "carried_over": 11,
+      "goal": "Login with passkeys",
+      "goal_met": false
+    },
+    {
+      "squad": "MA",
+      "number": 47,
+      "committed": 38,
+      "completed": 30,
+      "unplanned": 2,
+      "carried_over": 8,
+      "goal": "In-app claims entry point",
+      "goal_met": false
+    },
+    {
+      "squad": "MA",
+      "number": 48,
+      "committed": 44,
+      "completed": 29,
+      "unplanned": 5,
+      "carried_over": 15,
+      "goal": "Trip wallet sharing",
+      "goal_met": false
+    },
+    {
+      "squad": "CP",
+      "number": 43,
+      "committed": 31,
+      "completed": 20,
+      "unplanned": 11,
+      "carried_over": 11,
+      "goal": "Document upload for claims",
+      "goal_met": false
+    },
+    {
+      "squad": "CP",
+      "number": 44,
+      "committed": 26,
+      "completed": 19,
+      "unplanned": 11,
+      "carried_over": 7,
+      "goal": "Claim status timeline",
+      "goal_met": false
+    },
+    {
+      "squad": "CP",
+      "number": 45,
+      "committed": 26,
+      "completed": 17,
+      "unplanned": 12,
+      "carried_over": 9,
+      "goal": "Refund API v2 contract",
+      "goal_met": false
+    },
+    {
+      "squad": "CP",
+      "number": 46,
+      "committed": 26,
+      "completed": 22,
+      "unplanned": 12,
+      "carried_over": 4,
+      "goal": "Fraud flag in triage",
+      "goal_met": false
+    },
+    {
+      "squad": "CP",
+      "number": 47,
+      "committed": 27,
+      "completed": 16,
+      "unplanned": 10,
+      "carried_over": 11,
+      "goal": "Faster claim form",
+      "goal_met": false
+    },
+    {
+      "squad": "CP",
+      "number": 48,
+      "committed": 26,
+      "completed": 17,
+      "unplanned": 9,
+      "carried_over": 9,
+      "goal": "Refund API v2 first endpoint",
+      "goal_met": false
+    },
+    {
+      "squad": "PA",
+      "number": 43,
+      "committed": 29,
+      "completed": 24,
+      "unplanned": 1,
+      "carried_over": 5,
+      "goal": "Partner onboarding checklist",
+      "goal_met": false
+    },
+    {
+      "squad": "PA",
+      "number": 44,
+      "committed": 28,
+      "completed": 24,
+      "unplanned": 2,
+      "carried_over": 4,
+      "goal": "Rate limits per partner",
+      "goal_met": true
+    },
+    {
+      "squad": "PA",
+      "number": 45,
+      "committed": 25,
+      "completed": 22,
+      "unplanned": 2,
+      "carried_over": 3,
+      "goal": "Trip data endpoint design",
+      "goal_met": true
+    },
+    {
+      "squad": "PA",
+      "number": 46,
+      "committed": 25,
+      "completed": 19,
+      "unplanned": 2,
+      "carried_over": 6,
+      "goal": "Webhook retries",
+      "goal_met": false
+    },
+    {
+      "squad": "PA",
+      "number": 47,
+      "committed": 24,
+      "completed": 17,
+      "unplanned": 3,
+      "carried_over": 7,
+      "goal": "Sandbox self-service",
+      "goal_met": false
+    },
+    {
+      "squad": "PA",
+      "number": 48,
+      "committed": 23,
+      "completed": 21,
+      "unplanned": 2,
+      "carried_over": 2,
+      "goal": "Trip data endpoint build",
+      "goal_met": true
+    },
+    {
+      "squad": "BO",
+      "number": 43,
+      "committed": 18,
+      "completed": 15,
+      "unplanned": 2,
+      "carried_over": 3,
+      "goal": "Refund queue view",
+      "goal_met": false
+    },
+    {
+      "squad": "BO",
+      "number": 44,
+      "committed": 17,
+      "completed": 15,
+      "unplanned": 2,
+      "carried_over": 2,
+      "goal": "Agent notes on policies",
+      "goal_met": true
+    },
+    {
+      "squad": "BO",
+      "number": 45,
+      "committed": 18,
+      "completed": 15,
+      "unplanned": 1,
+      "carried_over": 3,
+      "goal": "Bulk policy changes",
+      "goal_met": false
+    },
+    {
+      "squad": "BO",
+      "number": 46,
+      "committed": 16,
+      "completed": 14,
+      "unplanned": 1,
+      "carried_over": 2,
+      "goal": "Partner billing setup",
+      "goal_met": true
+    },
+    {
+      "squad": "BO",
+      "number": 47,
+      "committed": 21,
+      "completed": 21,
+      "unplanned": 2,
+      "carried_over": 0,
+      "goal": "Audit log export",
+      "goal_met": true
+    },
+    {
+      "squad": "BO",
+      "number": 48,
+      "committed": 17,
+      "completed": 17,
+      "unplanned": 1,
+      "carried_over": 0,
+      "goal": "Refund automation rules",
+      "goal_met": true
+    }
+  ],
+  "burndowns": [
+    {
+      "squad": "BW",
+      "committed": 35,
+      "remaining": [
+        35,
+        32,
+        28,
+        25,
+        21,
+        18
+      ]
+    },
+    {
+      "squad": "MA",
+      "committed": 42,
+      "remaining": [
+        42,
+        41,
+        39,
+        38,
+        36,
+        34
+      ]
+    },
+    {
+      "squad": "CP",
+      "committed": 29,
+      "remaining": [
+        29,
+        27,
+        31,
+        30,
+        33,
+        30
+      ]
+    },
+    {
+      "squad": "PA",
+      "committed": 25,
+      "remaining": [
+        25,
+        23,
+        22,
+        22,
+        22,
+        21
+      ]
+    },
+    {
+      "squad": "BO",
+      "committed": 18,
+      "remaining": [
+        18,
+        16,
+        14,
+        13,
+        11,
+        9
+      ]
+    }
+  ],
+  "cycle_times": {
+    "BW": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      7,
+      7,
+      7,
+      9,
+      10
+    ],
+    "MA": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      6,
+      6,
+      6,
+      6,
+      7,
+      7,
+      8,
+      9,
+      9,
+      9,
+      12,
+      12,
+      12,
+      15,
+      17,
+      28
+    ],
+    "CP": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      7,
+      8,
+      8
+    ],
+    "PA": [
+      2,
+      4,
+      4,
+      4,
+      5,
+      5,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      7,
+      7,
+      7,
+      8,
+      8,
+      8,
+      9,
+      9,
+      10,
+      10,
+      10,
+      11,
+      11,
+      12,
+      12,
+      12,
+      13,
+      13,
+      14,
+      15,
+      16,
+      16,
+      17,
+      18,
+      18,
+      26,
+      28,
+      30
+    ],
+    "BO": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      6,
+      7,
+      8,
+      8,
+      9
+    ]
+  },
+  "impediments": [
+    {
+      "id": "IMP-118",
+      "squad": "PA",
+      "title": "Partner sandbox credentials not issued by the partner",
+      "raised": "2026-11-16",
+      "owner": "Delivery manager with partner manager",
+      "status": "open",
+      "resolved": null
+    },
+    {
+      "id": "IMP-121",
+      "squad": "MA",
+      "title": "Shared test environment down two days a week",
+      "raised": "2026-11-20",
+      "owner": "IT platform",
+      "status": "open",
+      "resolved": null
+    },
+    {
+      "id": "IMP-123",
+      "squad": "CP",
+      "title": "Production incidents pulling two developers off the sprint",
+      "raised": "2026-11-24",
+      "owner": "Delivery manager with head of IT",
+      "status": "open",
+      "resolved": null
+    },
+    {
+      "id": "IMP-119",
+      "squad": "BW",
+      "title": "Waiting for legal copy for the cancellation flow",
+      "raised": "2026-11-17",
+      "owner": "Product manager, Booking",
+      "status": "resolved",
+      "resolved": "2026-11-20"
+    },
+    {
+      "id": "IMP-120",
+      "squad": "MA",
+      "title": "App Store review rejected build 5.12",
+      "raised": "2026-11-18",
+      "owner": "Mobile lead",
+      "status": "resolved",
+      "resolved": "2026-11-20"
+    },
+    {
+      "id": "IMP-122",
+      "squad": "CP",
+      "title": "Design hand-off missing for refund screens",
+      "raised": "2026-11-23",
+      "owner": "Design lead",
+      "status": "resolved",
+      "resolved": "2026-11-24"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "M1",
+      "squad": "BW",
+      "title": "Core Web Vitals green on mobile",
+      "phase": "Test",
+      "owner": "Product manager, Booking",
+      "target": "2026-12-18",
+      "dependencies": []
+    },
+    {
+      "id": "M2",
+      "squad": "BW",
+      "title": "New cancellation flow live",
+      "phase": "Build",
+      "owner": "Product manager, Booking",
+      "target": "2027-01-20",
+      "dependencies": [
+        {
+          "title": "Refund API v2",
+          "from_squad": "CP",
+          "due": "2027-01-08",
+          "status": "late",
+          "note": "forecast 15 Jan 2027"
+        }
+      ]
+    },
+    {
+      "id": "M3",
+      "squad": "BO",
+      "title": "Refund automation for agents",
+      "phase": "Build",
+      "owner": "Product manager, Operations",
+      "target": "2027-01-27",
+      "dependencies": [
+        {
+          "title": "Refund API v2",
+          "from_squad": "CP",
+          "due": "2027-01-08",
+          "status": "late",
+          "note": "forecast 15 Jan 2027"
+        }
+      ]
+    },
+    {
+      "id": "M4",
+      "squad": "MA",
+      "title": "App 6.0 with trip wallet",
+      "phase": "Build",
+      "owner": "Product manager, Mobile",
+      "target": "2027-02-10",
+      "dependencies": [
+        {
+          "title": "Trip data endpoint",
+          "from_squad": "PA",
+          "due": "2027-01-29",
+          "status": "blocked",
+          "note": "IMP-118"
+        }
+      ]
+    },
+    {
+      "id": "M5",
+      "squad": "CP",
+      "title": "Claims self-service upload",
+      "phase": "Discovery",
+      "owner": "Product manager, Claims",
+      "target": "2027-02-24",
+      "dependencies": []
+    },
+    {
+      "id": "M6",
+      "squad": "PA",
+      "title": "Three new partners onboarded",
+      "phase": "Build",
+      "owner": "Product manager, Partners",
+      "target": "2027-03-10",
+      "dependencies": [
+        {
+          "title": "Partner billing setup",
+          "from_squad": "BO",
+          "due": "2027-02-19",
+          "status": "on_track",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "deployments": [
+    {
+      "when": "2026-11-30",
+      "env": "TEST",
+      "squad": "BW",
+      "version": "3.41.0",
+      "qa": "passed",
+      "change_approved": null
+    },
+    {
+      "when": "2026-12-01",
+      "env": "PROD",
+      "squad": "BW",
+      "version": "3.40.2",
+      "qa": "passed",
+      "change_approved": true
+    },
+    {
+      "when": "2026-12-02",
+      "env": "TEST",
+      "squad": "MA",
+      "version": "5.13.0",
+      "qa": "in_progress",
+      "change_approved": null
+    },
+    {
+      "when": "2026-12-03",
+      "env": "PROD",
+      "squad": "CP",
+      "version": "2.8.0",
+      "qa": "in_progress",
+      "change_approved": false
+    },
+    {
+      "when": "2026-12-09",
+      "env": "PROD",
+      "squad": "MA",
+      "version": "5.13.0",
+      "qa": "not_started",
+      "change_approved": false
+    },
+    {
+      "when": "2026-12-10",
+      "env": "PROD",
+      "squad": "PA",
+      "version": "1.22.0",
+      "qa": "blocked",
+      "change_approved": false
+    },
+    {
+      "when": "2026-12-14",
+      "env": "TEST",
+      "squad": "BO",
+      "version": "4.5.0",
+      "qa": "not_started",
+      "change_approved": null
+    }
+  ]
+}

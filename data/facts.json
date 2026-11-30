@@ -1,0 +1,142 @@
+{
+  "sprint": {
+    "number": 49,
+    "day": 5,
+    "days": 10,
+    "as_of": "27 Nov 2026"
+  },
+  "summary": {
+    "squads": 5,
+    "say_do_all": 81,
+    "goals_met": 13,
+    "goals_total": 30,
+    "burn_on_track": 2,
+    "impediments_open": 3,
+    "impediments_aged": 1,
+    "milestones_at_risk": 3,
+    "milestones": 6,
+    "prod_next_10": 4,
+    "prod_not_ready": 2
+  },
+  "squads": [
+    {
+      "name": "Booking Web",
+      "goal": "Cancellation flow ready for UAT",
+      "burn_status": "on track",
+      "remaining": 18,
+      "ideal": 17.5,
+      "committed": 35,
+      "say_do": 92
+    },
+    {
+      "name": "Mobile App",
+      "goal": "Trip wallet sharing in beta",
+      "burn_status": "behind",
+      "remaining": 34,
+      "ideal": 21,
+      "committed": 42,
+      "say_do": 73
+    },
+    {
+      "name": "Claims Portal",
+      "goal": "Refund API v2 second endpoint",
+      "burn_status": "scope growing",
+      "remaining": 30,
+      "ideal": 14.5,
+      "committed": 29,
+      "say_do": 70
+    },
+    {
+      "name": "Partner API",
+      "goal": "Trip data endpoint in sandbox",
+      "burn_status": "behind",
+      "remaining": 21,
+      "ideal": 12.5,
+      "committed": 25,
+      "say_do": 79
+    },
+    {
+      "name": "Back Office",
+      "goal": "Refund automation rules in test",
+      "burn_status": "on track",
+      "remaining": 9,
+      "ideal": 9,
+      "committed": 18,
+      "say_do": 96
+    }
+  ],
+  "impediments_aged": [
+    {
+      "id": "IMP-118",
+      "squad": "Partner API",
+      "title": "Partner sandbox credentials not issued by the partner",
+      "age": 9,
+      "owner": "Delivery manager with partner manager"
+    }
+  ],
+  "milestones_at_risk": [
+    {
+      "id": "M2",
+      "title": "New cancellation flow live",
+      "target": "20 Jan 2027",
+      "reasons": [
+        "Refund API v2 (Claims Portal) is late, forecast 15 Jan 2027"
+      ]
+    },
+    {
+      "id": "M3",
+      "title": "Refund automation for agents",
+      "target": "27 Jan 2027",
+      "reasons": [
+        "Refund API v2 (Claims Portal) is late, forecast 15 Jan 2027"
+      ]
+    },
+    {
+      "id": "M4",
+      "title": "App 6.0 with trip wallet",
+      "target": "10 Feb 2027",
+      "reasons": [
+        "Trip data endpoint (Partner API) is blocked, IMP-118"
+      ]
+    }
+  ],
+  "releases_attention": [
+    {
+      "squad": "Claims Portal",
+      "version": "2.8.0",
+      "date": "3 Dec 2026",
+      "state": "at risk",
+      "missing": [
+        "QA sign-off",
+        "change approval"
+      ]
+    },
+    {
+      "squad": "Partner API",
+      "version": "1.22.0",
+      "date": "10 Dec 2026",
+      "state": "blocked",
+      "missing": [
+        "QA sign-off",
+        "change approval"
+      ]
+    }
+  ],
+  "method_changes": [
+    {
+      "squad": "Mobile App",
+      "suggested": "Scrum",
+      "signal": "delivers 73% of what it commits"
+    },
+    {
+      "squad": "Claims Portal",
+      "suggested": "Kanban",
+      "signal": "40% of the work arrives mid-sprint"
+    },
+    {
+      "squad": "Partner API",
+      "suggested": "Scrum",
+      "signal": "85% of items take up to 17 working days, longer than a sprint"
+    }
+  ]
+}
