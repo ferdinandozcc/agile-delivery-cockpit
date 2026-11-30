@@ -1,0 +1,14 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pytest
+      - name: Tests (metrics, rules, method fit, update check)
+        run: python -m pytest -q
+      - name: Rebuild the dashboard (fails if the weekly update does not pass its check)
+        run: python build.py
