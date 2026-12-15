@@ -1,6 +1,6 @@
 # Agile delivery cockpit
 
-<a href="https://ferdinandozcc.github.io/agile-delivery-cockpit/"><img src="docs/hero.png" alt="Agile delivery cockpit: sprint health, impediments, dependencies, releases and method fit for five squads" width="100%"></a>
+<a href="https://ferdinandozcc.github.io/agile-delivery-cockpit/"><img src="docs/header.gif" alt="A short tour of the delivery overview: sprint health, impediments, the roadmap with dependencies and the weekly update" width="100%"></a>
 
 **[▶ Open the live dashboard](https://ferdinandozcc.github.io/agile-delivery-cockpit/)** (no install, works on a phone)
 
