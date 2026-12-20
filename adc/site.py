@@ -304,5 +304,12 @@ def render(c, health, imp, miles, rels, fit, summ, update, f):
 
     foot = f'<footer><div class="wrap">Agile delivery cockpit &middot; generated from the data on {fmt_date(c.as_of)} &middot; fictional data</div></footer>'
     return (f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-            f'<title>{E(c.brand)} &middot; Delivery overview</title><style>{CSS}</style></head><body>'
+            f'<title>{E(c.brand)} &middot; Delivery overview</title>'
+            '<meta name="description" content="Which squad will hit its sprint goal, what is blocking it and which releases are ready, read from the same data.">'
+            '<meta property="og:type" content="website"><meta property="og:title" content="Agile delivery cockpit">'
+            '<meta property="og:description" content="Which squad will hit its sprint goal, what is blocking it and which releases are ready, read from the same data.">'
+            '<meta property="og:image" content="https://ferdinandozcc.github.io/agile-delivery-cockpit/preview.png">'
+            '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
+            '<meta name="twitter:card" content="summary_large_image">'
+            f'<style>{CSS}</style></head><body>'
             f'{head}<main>{summary}{sprint}{impediments}{roadmap}{releases}{method}{upd}{jira}{rules}</main>{foot}</body></html>')
